@@ -154,6 +154,16 @@ engines such as <a href="https://g.co/datasetsearch">Google Dataset Search</a>.
 </table>
 </div>
 
+### Community Contributions
+
+The `community/` directory contains tools and enhancements contributed by the community:
+
+| Contribution | Description |
+|--------------|-------------|
+| [BISAC Classification](community/bisac-classification/) | Subject classification for all 28,044 books using BISAC headings, plus Gutenberg ID mapping |
+
+See the [community README](community/README.md) for contribution guidelines.
+
 ### Contact
 
 If you have any questions, please contact <a href="mailto:jwrae@google.com">Jack Rae</a>.

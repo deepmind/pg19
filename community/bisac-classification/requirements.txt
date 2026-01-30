@@ -1,0 +1,5 @@
+numpy>=1.20.0
+scikit-learn>=1.0.0
+# Optional dependencies
+streamlit>=1.20.0  # For interactive browser
+matplotlib>=3.5.0  # For visualizations
